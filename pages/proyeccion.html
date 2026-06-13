@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyección Personal – Geovanny Brito</title>
+
+    <link rel="icon" href="../img/mundito.ico" type="image/x-icon">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS personalizado de proyección (sobre Bootstrap) -->
+    <link rel="stylesheet" href="../css/proyeccion.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER / NAVBAR BOOTSTRAP ===== -->
+    <header>
+        <nav class="navbar navbar-expand-lg proy-navbar navbar-dark">
+            <div class="container-fluid px-3">
+
+                <a class="navbar-brand fw-bold" href="../index.html">
+                    <i class="fa-solid fa-house me-1"></i> Geovanny Brito
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="Menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navMenu">
+                    <ul class="navbar-nav ms-auto gap-1 py-2 py-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="../index.html">
+                                <i class="fa-solid fa-house"></i> Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="../index.html#objetivo">Objetivo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="../index.html#intereses">Intereses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="buscar.html">Buscar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="cto/contacto.html">
+                                <i class="fa-solid fa-envelope"></i> Contacto
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link" href="../portafolio/portafolio.html">Portafolio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link proy-nav-link active" href="proyeccion.html">
+                                <i class="fa-solid fa-rocket"></i> Proyección
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="proy-hero text-white text-center py-5">
+        <div class="container py-2">
+            <span class="badge proy-badge-dorado fs-6 mb-3">
+                <i class="fa-solid fa-star me-1"></i> Mi Visión de Futuro
+            </span>
+            <h1 class="display-5 fw-bold">Proyección Personal, Académica y Profesional</h1>
+            <p class="lead mt-3 mx-auto" style="max-width:680px;">
+                Aquí defino hacia dónde quiero llegar, qué habilidades deseo fortalecer
+                y qué metas espero alcanzar como Ingeniero en Tecnologías de la Información.
+            </p>
+            <a href="#metas" class="btn proy-btn-dorado btn-lg mt-3 me-2">
+                <i class="fa-solid fa-bullseye me-1"></i> Ver mis metas
+            </a>
+            <button class="btn btn-outline-light btn-lg mt-3"
+                data-bs-toggle="modal" data-bs-target="#modalContacto">
+                <i class="fa-solid fa-paper-plane me-1"></i> Contáctame
+            </button>
+        </div>
+    </section>
+
+    <!-- ===== ALERTA INFORMATIVA ===== -->
+    <div class="container mt-4">
+        <div class="alert proy-alert alert-dismissible fade show" role="alert">
+            <i class="fa-solid fa-circle-info me-2"></i>
+            Esta página es parte de mi portafolio de aprendizaje:
+            primero <strong>HTML</strong>, luego <strong>CSS</strong> y ahora <strong>Bootstrap 5</strong>.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+        </div>
+    </div>
+
+    <!-- ===== MAIN ===== -->
+    <main class="container my-4">
+
+        <!-- === PERFIL FUTURO: Cards en Grid === -->
+        <section id="perfil" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-user-tie me-2"></i>Perfil Profesional Futuro
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-4">
+                    <article class="card h-100 proy-card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fa-solid fa-code proy-icono me-2"></i>Desarrollo Full Stack
+                                <span class="badge proy-badge-verde ms-1">Meta principal</span>
+                            </h5>
+                            <p class="card-text">
+                                Aspiro a dominar el frontend y el backend, construyendo aplicaciones
+                                web completas con frameworks modernos como React y Node.js.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="#habilidades" class="btn proy-btn-verde btn-sm">
+                                <i class="fa-solid fa-arrow-right me-1"></i>Ver habilidades
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <article class="card h-100 proy-card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fa-solid fa-network-wired proy-icono me-2"></i>Arquitectura de Redes
+                                <span class="badge proy-badge-dorado ms-1">En progreso</span>
+                            </h5>
+                            <p class="card-text">
+                                Continuar con la certificación Cisco CCNA para diseñar infraestructuras
+                                de red seguras y escalables en entornos empresariales reales.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="#certificaciones" class="btn proy-btn-verde btn-sm">
+                                <i class="fa-solid fa-arrow-right me-1"></i>Ver certificaciones
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <article class="card h-100 proy-card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <i class="fa-solid fa-database proy-icono me-2"></i>Gestión de Datos
+                                <span class="badge bg-secondary ms-1">Próximo</span>
+                            </h5>
+                            <p class="card-text">
+                                Profundizar en bases de datos relacionales y no relacionales,
+                                análisis de datos y herramientas como PostgreSQL y MongoDB.
+                            </p>
+                        </div>
+                        <div class="card-footer bg-transparent border-top-0">
+                            <a href="#proyectos" class="btn proy-btn-verde btn-sm">
+                                <i class="fa-solid fa-arrow-right me-1"></i>Ver proyectos
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- === METAS: Progress bars + Tabla === -->
+        <section id="metas" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-bullseye me-2"></i>Metas Académicas y Avance
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-lg-7">
+                    <div class="proy-caja p-4">
+                        <h5 class="mb-3">Progreso de habilidades técnicas</h5>
+
+                        <p class="mb-1 fw-bold">HTML &amp; CSS
+                            <span class="badge proy-badge-verde ms-1">Avanzado</span>
+                        </p>
+                        <div class="progress mb-3" style="height:18px;">
+                            <div class="progress-bar proy-progress-verde" role="progressbar"
+                                style="width:90%" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">90%</div>
+                        </div>
+
+                        <p class="mb-1 fw-bold">Bootstrap 5
+                            <span class="badge proy-badge-dorado ms-1">En aprendizaje</span>
+                        </p>
+                        <div class="progress mb-3" style="height:18px;">
+                            <div class="progress-bar proy-progress-dorado" role="progressbar"
+                                style="width:60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">60%</div>
+                        </div>
+
+                        <p class="mb-1 fw-bold">JavaScript</p>
+                        <div class="progress mb-3" style="height:18px;">
+                            <div class="progress-bar proy-progress-verde" role="progressbar"
+                                style="width:40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">40%</div>
+                        </div>
+
+                        <p class="mb-1 fw-bold">SQL / Bases de Datos</p>
+                        <div class="progress mb-3" style="height:18px;">
+                            <div class="progress-bar proy-progress-verde" role="progressbar"
+                                style="width:55%" aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">55%</div>
+                        </div>
+
+                        <p class="mb-1 fw-bold">Cisco CCNA / Redes</p>
+                        <div class="progress" style="height:18px;">
+                            <div class="progress-bar proy-progress-oscuro" role="progressbar"
+                                style="width:45%" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">45%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-5">
+                    <div class="proy-caja p-4 h-100">
+                        <h5 class="mb-3">Plan de metas por año</h5>
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-hover align-middle">
+                                <thead class="proy-table-head">
+                                    <tr>
+                                        <th>Año</th>
+                                        <th>Meta</th>
+                                        <th>Estado</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2026</td>
+                                        <td>Dominar Bootstrap 5</td>
+                                        <td><span class="badge proy-badge-dorado">En curso</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2026</td>
+                                        <td>Certificación CCNA</td>
+                                        <td><span class="badge bg-secondary">Pendiente</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2027</td>
+                                        <td>Aprender React.js</td>
+                                        <td><span class="badge bg-secondary">Pendiente</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2027</td>
+                                        <td>Primer proyecto real</td>
+                                        <td><span class="badge bg-secondary">Pendiente</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>2028</td>
+                                        <td>Graduación ESPE</td>
+                                        <td><span class="badge proy-badge-verde">Meta final</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- === HABILIDADES: Acordeón con List Groups anidados === -->
+        <section id="habilidades" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-gears me-2"></i>Habilidades a Desarrollar
+            </h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+                    <div class="accordion proy-accordion" id="acordeonHabilidades">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button proy-accordion-btn" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#habFront">
+                                    <i class="fa-solid fa-palette me-2"></i> Frontend
+                                </button>
+                            </h2>
+                            <div id="habFront" class="accordion-collapse collapse show"
+                                data-bs-parent="#acordeonHabilidades">
+                                <div class="accordion-body p-0">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            HTML5 Semántico
+                                            <span class="badge proy-badge-verde rounded-pill">Dominado</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            CSS3 / Flexbox / Grid
+                                            <span class="badge proy-badge-verde rounded-pill">Dominado</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Bootstrap 5
+                                            <span class="badge proy-badge-dorado rounded-pill">En curso</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            JavaScript / React
+                                            <span class="badge bg-secondary rounded-pill">Próximo</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button proy-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#habBack">
+                                    <i class="fa-solid fa-server me-2"></i> Backend &amp; Datos
+                                </button>
+                            </h2>
+                            <div id="habBack" class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonHabilidades">
+                                <div class="accordion-body p-0">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            SQL / Access
+                                            <span class="badge proy-badge-verde rounded-pill">Intermedio</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Python
+                                            <span class="badge proy-badge-dorado rounded-pill">Básico</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Node.js / Express
+                                            <span class="badge bg-secondary rounded-pill">Próximo</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            MongoDB
+                                            <span class="badge bg-secondary rounded-pill">Próximo</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button proy-accordion-btn collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#habRedes">
+                                    <i class="fa-solid fa-network-wired me-2"></i> Redes &amp; Infraestructura
+                                </button>
+                            </h2>
+                            <div id="habRedes" class="accordion-collapse collapse"
+                                data-bs-parent="#acordeonHabilidades">
+                                <div class="accordion-body p-0">
+                                    <ul class="list-group list-group-flush">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Cisco Packet Tracer
+                                            <span class="badge proy-badge-verde rounded-pill">En curso</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            VLANs / Subnetting
+                                            <span class="badge proy-badge-dorado rounded-pill">Aprendiendo</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Seguridad de red
+                                            <span class="badge bg-secondary rounded-pill">Próximo</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Aside: información complementaria -->
+                <aside class="col-12 col-md-6">
+                    <div class="proy-caja p-4 h-100">
+                        <h5><i class="fa-solid fa-lightbulb proy-icono me-2"></i>¿Por qué estas habilidades?</h5>
+                        <p>
+                            El mercado laboral en Ecuador y Latinoamérica demanda profesionales que combinen
+                            desarrollo de software con conocimiento de redes. Mi plan de formación cubre ambas
+                            áreas para ser un perfil completo y competitivo.
+                        </p>
+                        <hr>
+                        <h6 class="fw-bold mt-3">Herramientas que ya uso:</h6>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">
+                                <i class="fa-brands fa-github proy-icono me-2"></i>GitHub
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fa-solid fa-code proy-icono me-2"></i>VS Code
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fa-solid fa-diagram-project proy-icono me-2"></i>Cisco Packet Tracer
+                            </li>
+                            <li class="list-group-item">
+                                <i class="fa-solid fa-chart-line proy-icono me-2"></i>MATLAB / Scilab
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <!-- === PROYECTOS FUTUROS: Carrusel dentro de Card === -->
+        <section id="proyectos" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-diagram-project me-2"></i>Proyectos que Espero Construir
+            </h2>
+
+            <div class="card proy-card shadow-sm">
+                <div class="card-header proy-card-header d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-rocket"></i>
+                    <span>Proyectos futuros – desliza para ver</span>
+                    <span class="badge proy-badge-dorado ms-auto">3 proyectos</span>
+                </div>
+                <div class="card-body p-0">
+                    <div id="carruselProyectos" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carruselProyectos"
+                                data-bs-slide-to="0" class="active" aria-current="true"></button>
+                            <button type="button" data-bs-target="#carruselProyectos"
+                                data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#carruselProyectos"
+                                data-bs-slide-to="2"></button>
+                        </div>
+
+                        <div class="carousel-inner proy-carousel-inner">
+
+                            <div class="carousel-item active">
+                                <div class="proy-slide d-flex flex-column justify-content-center align-items-center text-center p-5">
+                                    <i class="fa-solid fa-globe fa-4x proy-icono mb-3"></i>
+                                    <h4 class="fw-bold">Sistema de Portafolio Personal</h4>
+                                    <p class="col-12 col-md-8">
+                                        Versión completa de este portafolio con backend en Node.js,
+                                        base de datos para almacenar proyectos y panel de administración.
+                                    </p>
+                                    <span class="badge proy-badge-verde px-3 py-2">2027</span>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="proy-slide d-flex flex-column justify-content-center align-items-center text-center p-5">
+                                    <i class="fa-solid fa-network-wired fa-4x proy-icono mb-3"></i>
+                                    <h4 class="fw-bold">Simulador de Topologías de Red</h4>
+                                    <p class="col-12 col-md-8">
+                                        Aplicación web para visualizar y simular configuraciones de red
+                                        VLAN y subnetting, complementando mi estudio de CCNA.
+                                    </p>
+                                    <span class="badge proy-badge-verde px-3 py-2">2027</span>
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <div class="proy-slide d-flex flex-column justify-content-center align-items-center text-center p-5">
+                                    <i class="fa-solid fa-graduation-cap fa-4x proy-icono mb-3"></i>
+                                    <h4 class="fw-bold">Plataforma de Recursos ESPE</h4>
+                                    <p class="col-12 col-md-8">
+                                        Portal colaborativo para compartir apuntes, prácticas y recursos
+                                        de las materias de la carrera ITI en la ESPE.
+                                    </p>
+                                    <span class="badge proy-badge-verde px-3 py-2">2028</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button"
+                            data-bs-target="#carruselProyectos" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button"
+                            data-bs-target="#carruselProyectos" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === CERTIFICACIONES: List Group + texto === -->
+        <section id="certificaciones" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-certificate me-2"></i>Certificaciones y Aprendizajes Futuros
+            </h2>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-5">
+                    <ul class="list-group proy-list-group">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span><i class="fa-brands fa-cisco proy-icono me-2"></i>Cisco CCNA</span>
+                            <span class="badge proy-badge-dorado rounded-pill">2026</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span><i class="fa-brands fa-js proy-icono me-2"></i>JavaScript Avanzado</span>
+                            <span class="badge bg-secondary rounded-pill">2027</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span><i class="fa-brands fa-react proy-icono me-2"></i>React Developer</span>
+                            <span class="badge bg-secondary rounded-pill">2027</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span><i class="fa-brands fa-aws proy-icono me-2"></i>AWS Cloud Practitioner</span>
+                            <span class="badge bg-secondary rounded-pill">2028</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            <span><i class="fa-solid fa-graduation-cap proy-icono me-2"></i>Ingeniería ITI – ESPE</span>
+                            <span class="badge proy-badge-verde rounded-pill">2028</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <article class="col-12 col-md-7">
+                    <div class="proy-caja p-4 h-100">
+                        <h5><i class="fa-solid fa-road proy-icono me-2"></i>Mi hoja de ruta</h5>
+                        <p>
+                            El camino que planeo seguir combina formación académica en la ESPE con
+                            aprendizaje autodidacta en Coursera, freeCodeCamp y la documentación oficial
+                            de cada tecnología.
+                        </p>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <span class="badge proy-badge-verde px-3 py-2">
+                                <i class="fa-solid fa-check me-1"></i>HTML &amp; CSS
+                            </span>
+                            <span class="badge proy-badge-dorado px-3 py-2">
+                                <i class="fa-solid fa-spinner me-1"></i>Bootstrap 5
+                            </span>
+                            <span class="badge bg-secondary px-3 py-2">JavaScript</span>
+                            <span class="badge bg-secondary px-3 py-2">React</span>
+                            <span class="badge bg-secondary px-3 py-2">Node.js</span>
+                            <span class="badge bg-secondary px-3 py-2">SQL Avanzado</span>
+                            <span class="badge bg-secondary px-3 py-2">AWS</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- === INSTITUCIÓN: Figure + imagen === -->
+        <section id="institucion" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-university me-2"></i>Mi Institución
+            </h2>
+            <div class="row g-4 align-items-center">
+                <div class="col-12 col-md-4 text-center">
+                    <figure class="figure">
+                        <img src="../img/espe/imagenEjemploEspe.png"
+                            alt="Universidad de las Fuerzas Armadas ESPE"
+                            class="img-fluid rounded proy-img-inst">
+                        <figcaption class="figure-caption text-center mt-2">
+                            Universidad de las Fuerzas Armadas ESPE
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-md-8">
+                    <p>
+                        Actualmente estudio en la <strong>Universidad de las Fuerzas Armadas ESPE</strong>,
+                        donde me formo como Ingeniero en Tecnologías de la Información.
+                    </p>
+                    <p>
+                        Mi proyección incluye participar en proyectos de investigación, mantener un buen
+                        rendimiento académico y graduarme en 2028 con un perfil técnico sólido.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap mt-3">
+                        <a href="https://www.espe.edu.ec" target="_blank" class="btn proy-btn-verde btn-sm">
+                            <i class="fa-solid fa-external-link-alt me-1"></i>Sitio oficial ESPE
+                        </a>
+                        <a href="../portafolio/portafolio.html" class="btn btn-outline-secondary btn-sm">
+                            <i class="fa-solid fa-briefcase me-1"></i>Ver mi portafolio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- === FORMULARIO === -->
+        <section id="formulario" class="mb-5">
+            <h2 class="proy-titulo-seccion">
+                <i class="fa-solid fa-envelope-open-text me-2"></i>Comparte una Meta Conmigo
+            </h2>
+            <div class="card proy-card shadow-sm">
+                <div class="card-body p-4">
+                    <p class="text-muted mb-4">
+                        ¿Tienes sugerencias de recursos o metas similares? Comparte tu experiencia.
+                    </p>
+                    <form method="GET" action="buscar.html">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="fNombre" class="form-label fw-bold">Nombre</label>
+                                <input type="text" class="form-control proy-input"
+                                    id="fNombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="fCorreo" class="form-label fw-bold">Correo electrónico</label>
+                                <input type="email" class="form-control proy-input"
+                                    id="fCorreo" name="correo" placeholder="tu@correo.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="fArea" class="form-label fw-bold">Área tecnológica</label>
+                                <select class="form-select proy-input" id="fArea" name="area">
+                                    <option value="">Selecciona un área</option>
+                                    <option>Frontend</option>
+                                    <option>Backend</option>
+                                    <option>Redes</option>
+                                    <option>Data Science</option>
+                                    <option>Ciberseguridad</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="fMensaje" class="form-label fw-bold">Mensaje o sugerencia</label>
+                                <textarea class="form-control proy-input" id="fMensaje"
+                                    name="mensaje" rows="3"
+                                    placeholder="Comparte una meta, recurso o consejo..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox"
+                                        id="fAcepta" name="acepta" value="si" required>
+                                    <label class="form-check-label" for="fAcepta">
+                                        Acepto que este formulario es de carácter académico
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12 d-flex gap-2">
+                                <button type="submit" class="btn proy-btn-verde">
+                                    <i class="fa-solid fa-paper-plane me-1"></i>Enviar
+                                </button>
+                                <button type="reset" class="btn btn-outline-secondary">
+                                    <i class="fa-solid fa-rotate-left me-1"></i>Limpiar
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== MODAL DE CONTACTO ===== -->
+    <div class="modal fade" id="modalContacto" tabindex="-1"
+        aria-labelledby="modalContactoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header proy-modal-header">
+                    <h5 class="modal-title text-white" id="modalContactoLabel">
+                        <i class="fa-solid fa-envelope me-2"></i>Contacto rápido
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Puedes contactarme a través de:</p>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <i class="fa-solid fa-envelope proy-icono me-2"></i>
+                            <a href="cto/contacto.html">Formulario de contacto</a>
+                        </li>
+                        <li class="list-group-item">
+                            <i class="fa-brands fa-github proy-icono me-2"></i>
+                            github.com/geovannybrito
+                        </li>
+                        <li class="list-group-item">
+                            <i class="fa-brands fa-linkedin proy-icono me-2"></i>
+                            linkedin.com/in/geovannybrito
+                        </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm"
+                        data-bs-dismiss="modal">Cerrar</button>
+                    <a href="cto/contacto.html" class="btn proy-btn-verde btn-sm">
+                        <i class="fa-solid fa-envelope me-1"></i>Ir al formulario
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="proy-footer text-white text-center py-4 mt-4">
+        <div class="container">
+            <p class="mb-1">
+                <i class="fa-solid fa-rocket me-1"></i>
+                Proyección Profesional – Geovanny Brito Casanova
+            </p>
+            <p class="mb-1">
+                <a href="../index.html" class="text-white me-3">
+                    <i class="fa-solid fa-house me-1"></i>Inicio
+                </a>
+                <a href="../portafolio/portafolio.html" class="text-white me-3">
+                    <i class="fa-solid fa-briefcase me-1"></i>Portafolio
+                </a>
+                <a href="cto/contacto.html" class="text-white">
+                    <i class="fa-solid fa-envelope me-1"></i>Contacto
+                </a>
+            </p>
+            <p class="mb-0 mt-2 small">
+                &copy; 2026 Geovanny Brito Casanova – Universidad de las Fuerzas Armadas ESPE
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

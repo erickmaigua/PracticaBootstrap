@@ -1,0 +1,305 @@
+/* ============================================================
+   proyeccion.css
+   Estilos propios de pages/proyeccion.html.
+   Solo afecta a la página de proyección, no modifica nada del
+   CSS existente del proyecto.
+   Paleta del proyecto: #0d1910 (oscuro), #1b7505 (verde), #dba112 (dorado)
+   ============================================================ */
+
+
+/* ============================================================
+   NAVBAR BOOTSTRAP PERSONALIZADO
+   ============================================================ */
+
+.proy-navbar {
+    background-color: #0d1910;
+}
+
+.proy-nav-link {
+    color: #f0f0f0 !important;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.proy-nav-link:hover,
+.proy-nav-link.active {
+    background-color: #dba112;
+    color: #0d1910 !important;
+    text-decoration: none;
+}
+
+
+/* ============================================================
+   HERO / BANNER PRINCIPAL
+   ============================================================ */
+
+.proy-hero {
+    background: linear-gradient(135deg, #0d1910 0%, #163a0a 60%, #1b7505 100%);
+}
+
+
+/* ============================================================
+   BOTONES PERSONALIZADOS
+   ============================================================ */
+
+.proy-btn-verde {
+    background-color: #1b7505;
+    color: white;
+    border: none;
+}
+
+.proy-btn-verde:hover {
+    background-color: #0d1910;
+    color: white;
+}
+
+.proy-btn-dorado {
+    background-color: #dba112;
+    color: #0d1910;
+    border: none;
+    font-weight: bold;
+}
+
+.proy-btn-dorado:hover {
+    background-color: #c89010;
+    color: #0d1910;
+}
+
+
+/* ============================================================
+   BADGES PERSONALIZADOS
+   ============================================================ */
+
+.proy-badge-verde {
+    background-color: #1b7505 !important;
+    color: white;
+}
+
+.proy-badge-dorado {
+    background-color: #dba112 !important;
+    color: #0d1910;
+}
+
+
+/* ============================================================
+   ALERTA INFORMATIVA
+   ============================================================ */
+
+.proy-alert {
+    background-color: #fff8e6;
+    border-left: 5px solid #dba112;
+    color: #0d1910;
+    border-color: #dba112;
+}
+
+
+/* ============================================================
+   TÍTULOS DE SECCIÓN
+   (mismo estilo que h2 en general.css, pero usando clase
+   para no interferir con otras páginas)
+   ============================================================ */
+
+.proy-titulo-seccion {
+    color: #1b7505;
+    border-bottom: 2px solid #dba112;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+}
+
+
+/* ============================================================
+   CARDS
+   ============================================================ */
+
+.proy-card {
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.proy-card:hover {
+    border-color: #1b7505;
+    box-shadow: 0 4px 12px rgba(27, 117, 5, 0.15) !important;
+}
+
+.proy-card-header {
+    background-color: #0d1910;
+    color: white;
+    border-radius: 10px 10px 0 0 !important;
+    padding: 12px 16px;
+}
+
+
+/* ============================================================
+   CAJA / SECCIÓN INTERNA (equivale a section del general.css)
+   ============================================================ */
+
+.proy-caja {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+}
+
+
+/* ============================================================
+   ÍCONOS DEL PROYECTO
+   ============================================================ */
+
+.proy-icono {
+    color: #1b7505;
+}
+
+
+/* ============================================================
+   PROGRESS BARS
+   ============================================================ */
+
+.proy-progress-verde {
+    background-color: #1b7505;
+}
+
+.proy-progress-dorado {
+    background-color: #dba112;
+}
+
+.proy-progress-oscuro {
+    background-color: #0d1910;
+}
+
+
+/* ============================================================
+   TABLA
+   ============================================================ */
+
+.proy-table-head th {
+    background-color: #1b7505;
+    color: white;
+}
+
+
+/* ============================================================
+   ACORDEÓN
+   ============================================================ */
+
+.proy-accordion .proy-accordion-btn {
+    background-color: #f7fff4;
+    color: #0d1910;
+    font-weight: bold;
+}
+
+.proy-accordion .proy-accordion-btn:not(.collapsed) {
+    background-color: #1b7505;
+    color: white;
+    box-shadow: none;
+}
+
+.proy-accordion .proy-accordion-btn:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
+
+
+/* ============================================================
+   LIST GROUP PERSONALIZADO
+   ============================================================ */
+
+.proy-list-group .list-group-item {
+    border-left: 4px solid #1b7505;
+    transition: background-color 0.15s;
+}
+
+.proy-list-group .list-group-item:hover {
+    background-color: #f7fff4;
+}
+
+
+/* ============================================================
+   CARRUSEL
+   ============================================================ */
+
+.proy-carousel-inner {
+    background-color: #f7fff4;
+    border-radius: 0 0 10px 10px;
+    min-height: 280px;
+}
+
+.proy-slide {
+    min-height: 280px;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: #1b7505;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(30%) sepia(80%) saturate(600%) hue-rotate(90deg);
+}
+
+
+/* ============================================================
+   FORMULARIO
+   ============================================================ */
+
+.proy-input:focus {
+    border-color: #1b7505;
+    box-shadow: 0 0 0 0.2rem rgba(27, 117, 5, 0.25);
+}
+
+
+/* ============================================================
+   IMAGEN INSTITUCIÓN
+   ============================================================ */
+
+.proy-img-inst {
+    border: 3px solid #dba112;
+    max-width: 260px;
+}
+
+
+/* ============================================================
+   MODAL
+   ============================================================ */
+
+.proy-modal-header {
+    background-color: #0d1910;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.proy-footer {
+    background-color: #0d1910;
+}
+
+.proy-footer a:hover {
+    color: #dba112 !important;
+    text-decoration: none;
+}
+
+
+/* ============================================================
+   RESPONSIVE – Mobile First
+   ============================================================ */
+
+@media (max-width: 576px) {
+    .proy-hero h1 {
+        font-size: 1.6rem;
+    }
+
+    .proy-hero .lead {
+        font-size: 0.95rem;
+    }
+
+    .proy-carousel-inner,
+    .proy-slide {
+        min-height: 360px;
+    }
+
+    .proy-img-inst {
+        max-width: 180px;
+    }
+}
